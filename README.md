@@ -5,9 +5,9 @@ Its goal is to apply, in practice, the main concepts learned throughout the cour
 
 ---
 
-## 📌 Overview
+## Overview
 
-**Balta** is a **console application** that demonstrates a **Domain-Driven Design (DDD)-inspired approach** to modeling an educational domain, including:
+is a **console application** that models an educational domain, including:
 
 - Courses
 - Career tracks
@@ -15,13 +15,12 @@ Its goal is to apply, in practice, the main concepts learned throughout the cour
 - Students
 - Subscriptions and a simple payment flow
 
-The project emphasizes **domain clarity**, separation of responsibilities, and organization by **contexts**, making it a solid educational example and a good base for future extensions.
+The project emphasizes separation of responsibilities, and organization by **contexts**, making it a educational example.
 
 ---
 
-## 🧠 Applied Concepts
+## Applied Concepts
 
-- Domain modeling
 - Entities and object composition
 - Context separation (Bounded Contexts)
 - Domain notifications
@@ -30,7 +29,7 @@ The project emphasizes **domain clarity**, separation of responsibilities, and o
 
 ---
 
-## 🗂️ Project Structure
+## Structure
 
 ```
 ├── Project
@@ -48,9 +47,9 @@ The project emphasizes **domain clarity**, separation of responsibilities, and o
 
 ---
 
-## ✨ Demonstrated Features
+## Demonstrated Features
 
-- Domain models for **Courses**, **Modules**, and **Careers**
+-  models for **Courses**, **Modules**, and **Careers**
 - Association between careers and courses through `CareerItem`
 - Ordering logic for career items
 - Lightweight `Notifiable` mechanism for collecting domain messages.
@@ -58,7 +57,7 @@ The project emphasizes **domain clarity**, separation of responsibilities, and o
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **.NET 10**
 - **C# 14**
@@ -66,7 +65,7 @@ The project emphasizes **domain clarity**, separation of responsibilities, and o
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 Make sure you have the **.NET 10 SDK** installed.
 
@@ -82,23 +81,10 @@ The application will seed sample data and print careers and their ordered items 
 
 ---
 
-## 🚀 Suggested Next Steps
+## Educational Context
 
-- Add **unit tests** for domain rules
-- Improve and expand **domain validations and notifications**
-- Implement additional subscription providers
-- Mock payment gateways
-- Evolve the project into a **Web API** or web application
+This project is part of the **.NET Developer Fundamentals** career on **balta.io**, built with a strong focus on learning.
 
 ---
 
-## 🎓 Educational Context
-
-This project is part of the **.NET Developer Fundamentals** career on **balta.io**, built with a strong focus on learning, domain modeling, and clean code practices.
-
----
-
-## 👤 Author
-
-Developed by **Matheus Camargo**  
 .NET Developer Fundamentals student – balta.io

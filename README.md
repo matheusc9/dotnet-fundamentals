@@ -3,8 +3,6 @@
 This project was developed as the **final assignment of the ".NET Developer Fundamentals" career** from the [balta.io](https://balta.io) platform.
 Its goal is to apply, in practice, the main concepts learned throughout the course using **C# and .NET 10**, focusing on clean domain modeling and good project organization.
 
----
-
 ## Overview
 
 is a **console application** that models an educational domain, including:
@@ -17,8 +15,6 @@ is a **console application** that models an educational domain, including:
 
 The project emphasizes separation of responsibilities, and organization by **contexts**, making it a educational example.
 
----
-
 ## Applied Concepts
 
 - Entities and object composition
@@ -26,8 +22,6 @@ The project emphasizes separation of responsibilities, and organization by **con
 - Domain notifications
 - Simple layered organization
 - Console application as a domain runner/demo
-
----
 
 ## Structure
 
@@ -45,8 +39,6 @@ The project emphasizes separation of responsibilities, and organization by **con
 └── Program.cs
 ```
 
----
-
 ## Demonstrated Features
 
 -  models for **Courses**, **Modules**, and **Careers**
@@ -55,15 +47,11 @@ The project emphasizes separation of responsibilities, and organization by **con
 - Lightweight `Notifiable` mechanism for collecting domain messages.
 - Minimal subscription lifecycle demonstration.
 
----
-
 ## Tech Stack
 
 - **.NET 10**
 - **C# 14**
 - Console Application
-
----
 
 ## How to Run
 
@@ -78,8 +66,6 @@ dotnet run
 ```
 
 The application will seed sample data and print careers and their ordered items to the console.
-
----
 
 ## Educational Context
 
